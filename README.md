@@ -1,6 +1,6 @@
-<h1 align="center">⚡ Aktif Hizmetler &amp; Sistemler — Kentro</h1>
+<h1 align="center">⚡ Aktif Hizmetler &amp; Sistemler</h1>
 <p align="center">
-  <strong>Kendi halinde bir dev 🇹🇷</strong> • Discord &amp; MicUp Botları • CMD Araçları
+  <strong>Kentro</strong> • Discord &amp; MicUp Bot Altyapıları • CMD Araçları 🇹🇷
 </p>
 
 <p align="center">
@@ -19,28 +19,28 @@
 
 ### 📋 Güncel Hizmet Durumu
 
-| Hizmet | Kapsam | Durum |
+| Hizmet | Ne Sunuyorum? | Durum |
 | :--- | :--- | :--- |
-| **Discord Botları &amp; Sistemleri** | Public ve private botlar, otomasyon ve özel kurgular | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
-| **MicUp Botları (`kentrobey`)** | Merlin tabanlı modüler botlar, public ve private sistemler | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
-| **CMD Tool &amp; Otomasyon** | Terminal üzerinden hızlı çalışan yardımcı araçlar ve scriptler | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
+| **Discord Bot &amp; Sistemleri** | Sunucu otomasyonu, özel botlar, rol/kanal kurguları ve isteğe özel sistemler | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
+| **MicUp Botları (`kentrobey`)** | **Merlin** tabanlı modüler botlar (`Register`, `Welcome`, `Guard`, `Logger`, `Moderation`, `Eğlence` vb.) | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
+| **CMD Tool &amp; Otomasyon** | Terminal üzerinden hızlı çalışan yardımcı araçlar, kontrol ve otomasyon scriptleri | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
 
 ---
 
 ### 🧩 Örnek Görünümler
 
-#### 🎙️ MicUp — Merlin Modüler Bot Grubu
+#### 🎙️ MicUp — Merlin Modüler Bot Altyapısı
 <p align="center">
-  <img src="assets/micup-merlin.png" alt="MicUp Merlin Bot Altyapısı" />
+  <img src="assets/micup-merlin.png" alt="MicUp Merlin Bot Altyapısı" width="360" />
 </p>
 
 #### 🎧 Discord — MadeBy KentroBey Görünümü
 <p align="center">
-  <img src="assets/discord-setup.png" alt="Discord MadeBy KentroBey Görünümü" />
+  <img src="assets/discord-setup.png" alt="Discord MadeBy KentroBey Görünümü" width="380" />
 </p>
 
 ---
 
-### 💬 İletişim
+### 💬 İletişim &amp; Talep
 
-Özel bot veya sistem talepleri için **Discord**, **MicUp** (`kentrobey`) veya **Gmail** üzerinden ulaşabilirsin.
+Özel bot kurulumu, modüler sistem veya CMD aracı talepleri için **Discord**, **MicUp** (`kentrobey`) veya **Gmail** üzerinden iletişime geçebilirsin.
