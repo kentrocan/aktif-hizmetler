@@ -22,25 +22,25 @@
 | Hizmet | Ne Sunuyorum? | Durum |
 | :--- | :--- | :--- |
 | **Discord Bot &amp; Sistemleri** | Sunucu otomasyonu, özel botlar, rol/kanal kurguları ve isteğe özel sistemler | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
-| **MicUp Botları (`kentrobey`)** | **Merlin** tabanlı modüler botlar (`Register`, `Welcome`, `Guard`, `Logger`, `Moderation`, `Eğlence` vb.) | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
+| **MicUp Botları (`kentrobey`)** | Çoklu sunucu ve public odalar için özel botlar (`Register`, `Welcome`, `Guard`, `Information`, `Istatistics`, `Loca`, `Logger`, `Moderation`, `Eğlence`) | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
 | **CMD Tool &amp; Otomasyon** | Terminal üzerinden hızlı çalışan yardımcı araçlar, kontrol ve otomasyon scriptleri | ![Aktif](https://img.shields.io/badge/Durum-Aktif-2ea44f?style=flat-square) |
 
 ---
 
 ### 🧩 Örnek Görünümler
 
-#### 🎙️ MicUp — Merlin Modüler Bot Altyapısı
+<h4 align="center">🎙️ MicUp — Çoklu Sunucu Botları</h4>
 <p align="center">
-  <img src="assets/micup-merlin.png" alt="MicUp Merlin Bot Altyapısı" width="360" />
+  <img src="assets/micup-merlin.png" alt="MicUp Çoklu Sunucu Botları" width="360" />
 </p>
 
-#### 🎧 Discord — MadeBy KentroBey Görünümü
+<h4 align="center">🎧 Discord — Özel Bot Sistemleri</h4>
 <p align="center">
-  <img src="assets/discord-setup.png" alt="Discord MadeBy KentroBey Görünümü" width="380" />
+  <img src="assets/discord-setup.png" alt="Discord Özel Bot Sistemleri" width="380" />
 </p>
 
 ---
 
 ### 💬 İletişim &amp; Talep
 
-Özel bot kurulumu, modüler sistem veya CMD aracı talepleri için **Discord**, **MicUp** (`kentrobey`) veya **Gmail** üzerinden iletişime geçebilirsin.
+Özel bot kurulumu, çoklu sunucu botları veya CMD aracı talepleri için **Discord**, **MicUp** (`kentrobey`) veya **Gmail** üzerinden iletişime geçebilirsin.
