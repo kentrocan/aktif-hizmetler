@@ -76,7 +76,7 @@
 
 <p align="center">
   <a href="https://micup.gg/invite/c5DDWKLV" target="_blank">
-    <img src="assets/matrix-banner.jpg" alt="Matrix Development" width="480" />
+    <img src="assets/matrix-invite-card.svg" alt="Matrix Development Invite" width="432" />
   </a>
 </p>
 
