@@ -70,9 +70,21 @@
 
 ---
 
-### 💬 İletişim &amp; Talep
+### 💬 İletişim, Talep &amp; Matrix Development
 
-Özel bot kurulumu, çoklu sunucu botları veya CMD aracı talepleri için **Discord**, **MicUp** (`kentrobey`), **Instagram** (`@kentrobaskan`) veya **Gmail** üzerinden iletişime geçebilirsin.
+Özel bot kurulumu, çoklu sunucu botları veya CMD aracı talepleri için **Matrix Development** sunucumuzdan ticket açabilir veya **Discord**, **MicUp** (`kentrobey`), **Instagram** (`@kentrobaskan`), **Gmail** üzerinden iletişime geçebilirsin.
+
+<p align="center">
+  <a href="https://micup.gg/invite/c5DDWKLV" target="_blank">
+    <img src="assets/matrix-banner.jpg" alt="Matrix Development" width="480" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://micup.gg/invite/c5DDWKLV" target="_blank">
+    <img src="https://img.shields.io/badge/🚀_Matrix_Development'a_Katıl_(Sipariş_%26_Destek)-00aaff?style=for-the-badge" alt="Matrix Development" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/kentrocan">⬅️ Ana Profile Dön (github.com/kentrocan)</a>
